@@ -18,6 +18,7 @@ After couple of more weeks of radiation, the skin may turn pinkish or tanned. Wh
 * Always keep moisturizing the skin
 
 **Keeping Your Skin Smooth:**
+
 Skin reactions happen due to travelling of external beam radiation travels through the skin to reach the area being targeted for therapy. Radiation can cause skin reactions. The equipment used for radiation therapy does not generally cause huge damage to skin as some people experience any skin reactions with radiation therapy.
 
 * Follow the bathing instructions recommended universally
